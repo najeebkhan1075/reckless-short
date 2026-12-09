@@ -1,0 +1,133 @@
+{
+ "full_duration": 63.77975,
+ "sentence_sum_raw": 65.842877,
+ "scale": 0.9686659044379242,
+ "sentences": [
+  {
+   "sentence": "A small horse carried nine thousand pounds of ammunition up a mountain, alone, in one day.",
+   "start": 0.0,
+   "end": 4.752,
+   "duration": 4.752,
+   "words": 16
+  },
+  {
+   "sentence": "In October nineteen fifty-two, Marines bought a Mongolian mare at a Seoul racetrack for two hundred fifty dollars.",
+   "start": 4.752,
+   "end": 10.135,
+   "duration": 5.383,
+   "words": 18
+  },
+  {
+   "sentence": "Her stable boy needed money for his sister's artificial leg, so the horse went to war.",
+   "start": 10.135,
+   "end": 14.112,
+   "duration": 3.977,
+   "words": 16
+  },
+  {
+   "sentence": "Reckless joined the recoilless rifle platoon and learned to carry heavy shells in a pack saddle.",
+   "start": 14.112,
+   "end": 18.836,
+   "duration": 4.723,
+   "words": 16
+  },
+  {
+   "sentence": "She memorised the trail to the hilltop guns, and soon walked it without anyone leading her.",
+   "start": 18.836,
+   "end": 23.186,
+   "duration": 4.35,
+   "words": 16
+  },
+  {
+   "sentence": "In March nineteen fifty-three, at Outpost Vegas, those guns were firing almost without stopping.",
+   "start": 23.186,
+   "end": 27.622,
+   "duration": 4.436,
+   "words": 14
+  },
+  {
+   "sentence": "Trucks could not climb the steep broken trail, and men were needed at the guns.",
+   "start": 27.622,
+   "end": 31.169,
+   "duration": 3.547,
+   "words": 15
+  },
+  {
+   "sentence": "So Reckless went alone: fifty-one trips in one day, up and down that mountain.",
+   "start": 31.169,
+   "end": 35.49,
+   "duration": 4.321,
+   "words": 14
+  },
+  {
+   "sentence": "Three hundred eighty-six rounds.",
+   "start": 35.49,
+   "end": 37.171,
+   "duration": 1.681,
+   "words": 4
+  },
+  {
+   "sentence": "Nine thousand pounds.",
+   "start": 37.171,
+   "end": 38.565,
+   "duration": 1.394,
+   "words": 3
+  },
+  {
+   "sentence": "More than thirty-five miles.",
+   "start": 38.565,
+   "end": 40.217,
+   "duration": 1.652,
+   "words": 4
+  },
+  {
+   "sentence": "Luckily, she was small and sure-footed.",
+   "start": 40.217,
+   "end": 42.673,
+   "duration": 2.456,
+   "words": 6
+  },
+  {
+   "sentence": "Unluckily, she was wounded twice, and kept going anyway.",
+   "start": 42.673,
+   "end": 45.904,
+   "duration": 3.231,
+   "words": 9
+  },
+  {
+   "sentence": "It was like a delivery driver who memorised every street, then refused days off.",
+   "start": 45.904,
+   "end": 50.283,
+   "duration": 4.379,
+   "words": 14
+  },
+  {
+   "sentence": "The Marines promoted her: corporal, then sergeant, then staff sergeant, chevrons on her blanket.",
+   "start": 50.283,
+   "end": 54.719,
+   "duration": 4.436,
+   "words": 14
+  },
+  {
+   "sentence": "She retired to Camp Pendleton in nineteen sixty, an honoured Marine in pastures.",
+   "start": 54.719,
+   "end": 59.012,
+   "duration": 4.293,
+   "words": 13
+  },
+  {
+   "sentence": "Reckless was never a horse.",
+   "start": 59.012,
+   "end": 60.893,
+   "duration": 1.882,
+   "words": 5
+  },
+  {
+   "sentence": "She was the smallest Marine who carried the heaviest load.",
+   "start": 60.893,
+   "end": 63.78,
+   "duration": 2.886,
+   "words": 10
+  }
+ ]
+}

@@ -1,0 +1,1037 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.091
+ },
+ {
+  "word": "small",
+  "start": 0.131,
+  "end": 0.405
+ },
+ {
+  "word": "horse",
+  "start": 0.445,
+  "end": 0.719
+ },
+ {
+  "word": "carried",
+  "start": 0.759,
+  "end": 1.124
+ },
+ {
+  "word": "nine",
+  "start": 1.164,
+  "end": 1.392
+ },
+ {
+  "word": "thousand",
+  "start": 1.432,
+  "end": 1.843
+ },
+ {
+  "word": "pounds",
+  "start": 1.883,
+  "end": 2.202
+ },
+ {
+  "word": "of",
+  "start": 2.242,
+  "end": 2.379
+ },
+ {
+  "word": "ammunition",
+  "start": 2.419,
+  "end": 2.921
+ },
+ {
+  "word": "up",
+  "start": 2.961,
+  "end": 3.098
+ },
+ {
+  "word": "a",
+  "start": 3.138,
+  "end": 3.229
+ },
+ {
+  "word": "mountain,",
+  "start": 3.269,
+  "end": 3.725
+ },
+ {
+  "word": "alone,",
+  "start": 3.765,
+  "end": 4.084
+ },
+ {
+  "word": "in",
+  "start": 4.124,
+  "end": 4.261
+ },
+ {
+  "word": "one",
+  "start": 4.301,
+  "end": 4.484
+ },
+ {
+  "word": "day.",
+  "start": 4.524,
+  "end": 4.752
+ },
+ {
+  "word": "In",
+  "start": 4.752,
+  "end": 4.875
+ },
+ {
+  "word": "October",
+  "start": 4.915,
+  "end": 5.242
+ },
+ {
+  "word": "nineteen",
+  "start": 5.282,
+  "end": 5.65
+ },
+ {
+  "word": "fifty-two,",
+  "start": 5.69,
+  "end": 6.14
+ },
+ {
+  "word": "Marines",
+  "start": 6.18,
+  "end": 6.507
+ },
+ {
+  "word": "bought",
+  "start": 6.547,
+  "end": 6.833
+ },
+ {
+  "word": "a",
+  "start": 6.873,
+  "end": 6.955
+ },
+ {
+  "word": "Mongolian",
+  "start": 6.995,
+  "end": 7.404
+ },
+ {
+  "word": "mare",
+  "start": 7.444,
+  "end": 7.649
+ },
+ {
+  "word": "at",
+  "start": 7.689,
+  "end": 7.811
+ },
+ {
+  "word": "a",
+  "start": 7.851,
+  "end": 7.933
+ },
+ {
+  "word": "Seoul",
+  "start": 7.973,
+  "end": 8.218
+ },
+ {
+  "word": "racetrack",
+  "start": 8.258,
+  "end": 8.667
+ },
+ {
+  "word": "for",
+  "start": 8.707,
+  "end": 8.871
+ },
+ {
+  "word": "two",
+  "start": 8.911,
+  "end": 9.075
+ },
+ {
+  "word": "hundred",
+  "start": 9.115,
+  "end": 9.442
+ },
+ {
+  "word": "fifty",
+  "start": 9.482,
+  "end": 9.727
+ },
+ {
+  "word": "dollars.",
+  "start": 9.767,
+  "end": 10.135
+ },
+ {
+  "word": "Her",
+  "start": 10.135,
+  "end": 10.291
+ },
+ {
+  "word": "stable",
+  "start": 10.331,
+  "end": 10.602
+ },
+ {
+  "word": "boy",
+  "start": 10.642,
+  "end": 10.798
+ },
+ {
+  "word": "needed",
+  "start": 10.838,
+  "end": 11.109
+ },
+ {
+  "word": "money",
+  "start": 11.149,
+  "end": 11.382
+ },
+ {
+  "word": "for",
+  "start": 11.422,
+  "end": 11.577
+ },
+ {
+  "word": "his",
+  "start": 11.617,
+  "end": 11.773
+ },
+ {
+  "word": "sister's",
+  "start": 11.813,
+  "end": 12.162
+ },
+ {
+  "word": "artificial",
+  "start": 12.202,
+  "end": 12.629
+ },
+ {
+  "word": "leg,",
+  "start": 12.669,
+  "end": 12.863
+ },
+ {
+  "word": "so",
+  "start": 12.903,
+  "end": 13.02
+ },
+ {
+  "word": "the",
+  "start": 13.06,
+  "end": 13.215
+ },
+ {
+  "word": "horse",
+  "start": 13.255,
+  "end": 13.488
+ },
+ {
+  "word": "went",
+  "start": 13.528,
+  "end": 13.722
+ },
+ {
+  "word": "to",
+  "start": 13.762,
+  "end": 13.878
+ },
+ {
+  "word": "war.",
+  "start": 13.918,
+  "end": 14.112
+ },
+ {
+  "word": "Reckless",
+  "start": 14.112,
+  "end": 14.495
+ },
+ {
+  "word": "joined",
+  "start": 14.535,
+  "end": 14.832
+ },
+ {
+  "word": "the",
+  "start": 14.872,
+  "end": 15.043
+ },
+ {
+  "word": "recoilless",
+  "start": 15.083,
+  "end": 15.55
+ },
+ {
+  "word": "rifle",
+  "start": 15.59,
+  "end": 15.845
+ },
+ {
+  "word": "platoon",
+  "start": 15.885,
+  "end": 16.225
+ },
+ {
+  "word": "and",
+  "start": 16.265,
+  "end": 16.435
+ },
+ {
+  "word": "learned",
+  "start": 16.475,
+  "end": 16.815
+ },
+ {
+  "word": "to",
+  "start": 16.855,
+  "end": 16.983
+ },
+ {
+  "word": "carry",
+  "start": 17.023,
+  "end": 17.278
+ },
+ {
+  "word": "heavy",
+  "start": 17.318,
+  "end": 17.573
+ },
+ {
+  "word": "shells",
+  "start": 17.613,
+  "end": 17.91
+ },
+ {
+  "word": "in",
+  "start": 17.95,
+  "end": 18.078
+ },
+ {
+  "word": "a",
+  "start": 18.118,
+  "end": 18.203
+ },
+ {
+  "word": "pack",
+  "start": 18.243,
+  "end": 18.456
+ },
+ {
+  "word": "saddle.",
+  "start": 18.496,
+  "end": 18.836
+ },
+ {
+  "word": "She",
+  "start": 18.836,
+  "end": 18.999
+ },
+ {
+  "word": "memorised",
+  "start": 19.039,
+  "end": 19.446
+ },
+ {
+  "word": "the",
+  "start": 19.486,
+  "end": 19.649
+ },
+ {
+  "word": "trail",
+  "start": 19.689,
+  "end": 19.934
+ },
+ {
+  "word": "to",
+  "start": 19.974,
+  "end": 20.096
+ },
+ {
+  "word": "the",
+  "start": 20.136,
+  "end": 20.299
+ },
+ {
+  "word": "hilltop",
+  "start": 20.339,
+  "end": 20.665
+ },
+ {
+  "word": "guns,",
+  "start": 20.705,
+  "end": 20.95
+ },
+ {
+  "word": "and",
+  "start": 20.99,
+  "end": 21.153
+ },
+ {
+  "word": "soon",
+  "start": 21.193,
+  "end": 21.397
+ },
+ {
+  "word": "walked",
+  "start": 21.437,
+  "end": 21.722
+ },
+ {
+  "word": "it",
+  "start": 21.762,
+  "end": 21.884
+ },
+ {
+  "word": "without",
+  "start": 21.924,
+  "end": 22.251
+ },
+ {
+  "word": "anyone",
+  "start": 22.291,
+  "end": 22.576
+ },
+ {
+  "word": "leading",
+  "start": 22.616,
+  "end": 22.942
+ },
+ {
+  "word": "her.",
+  "start": 22.982,
+  "end": 23.186
+ },
+ {
+  "word": "In",
+  "start": 23.186,
+  "end": 23.307
+ },
+ {
+  "word": "March",
+  "start": 23.347,
+  "end": 23.589
+ },
+ {
+  "word": "nineteen",
+  "start": 23.629,
+  "end": 23.993
+ },
+ {
+  "word": "fifty-three,",
+  "start": 24.033,
+  "end": 24.557
+ },
+ {
+  "word": "at",
+  "start": 24.597,
+  "end": 24.718
+ },
+ {
+  "word": "Outpost",
+  "start": 24.758,
+  "end": 25.081
+ },
+ {
+  "word": "Vegas,",
+  "start": 25.121,
+  "end": 25.404
+ },
+ {
+  "word": "those",
+  "start": 25.444,
+  "end": 25.686
+ },
+ {
+  "word": "guns",
+  "start": 25.726,
+  "end": 25.928
+ },
+ {
+  "word": "were",
+  "start": 25.968,
+  "end": 26.17
+ },
+ {
+  "word": "firing",
+  "start": 26.21,
+  "end": 26.493
+ },
+ {
+  "word": "almost",
+  "start": 26.533,
+  "end": 26.815
+ },
+ {
+  "word": "without",
+  "start": 26.855,
+  "end": 27.178
+ },
+ {
+  "word": "stopping.",
+  "start": 27.218,
+  "end": 27.622
+ },
+ {
+  "word": "Trucks",
+  "start": 27.622,
+  "end": 27.883
+ },
+ {
+  "word": "could",
+  "start": 27.923,
+  "end": 28.147
+ },
+ {
+  "word": "not",
+  "start": 28.187,
+  "end": 28.337
+ },
+ {
+  "word": "climb",
+  "start": 28.377,
+  "end": 28.601
+ },
+ {
+  "word": "the",
+  "start": 28.641,
+  "end": 28.79
+ },
+ {
+  "word": "steep",
+  "start": 28.83,
+  "end": 29.054
+ },
+ {
+  "word": "broken",
+  "start": 29.094,
+  "end": 29.355
+ },
+ {
+  "word": "trail,",
+  "start": 29.395,
+  "end": 29.657
+ },
+ {
+  "word": "and",
+  "start": 29.697,
+  "end": 29.846
+ },
+ {
+  "word": "men",
+  "start": 29.886,
+  "end": 30.035
+ },
+ {
+  "word": "were",
+  "start": 30.075,
+  "end": 30.262
+ },
+ {
+  "word": "needed",
+  "start": 30.302,
+  "end": 30.563
+ },
+ {
+  "word": "at",
+  "start": 30.603,
+  "end": 30.715
+ },
+ {
+  "word": "the",
+  "start": 30.755,
+  "end": 30.905
+ },
+ {
+  "word": "guns.",
+  "start": 30.945,
+  "end": 31.169
+ },
+ {
+  "word": "So",
+  "start": 31.169,
+  "end": 31.313
+ },
+ {
+  "word": "Reckless",
+  "start": 31.353,
+  "end": 31.786
+ },
+ {
+  "word": "went",
+  "start": 31.826,
+  "end": 32.067
+ },
+ {
+  "word": "alone:",
+  "start": 32.107,
+  "end": 32.443
+ },
+ {
+  "word": "fifty-one",
+  "start": 32.483,
+  "end": 32.965
+ },
+ {
+  "word": "trips",
+  "start": 33.005,
+  "end": 33.293
+ },
+ {
+  "word": "in",
+  "start": 33.333,
+  "end": 33.478
+ },
+ {
+  "word": "one",
+  "start": 33.518,
+  "end": 33.71
+ },
+ {
+  "word": "day,",
+  "start": 33.75,
+  "end": 33.991
+ },
+ {
+  "word": "up",
+  "start": 34.031,
+  "end": 34.175
+ },
+ {
+  "word": "and",
+  "start": 34.215,
+  "end": 34.408
+ },
+ {
+  "word": "down",
+  "start": 34.448,
+  "end": 34.688
+ },
+ {
+  "word": "that",
+  "start": 34.728,
+  "end": 34.969
+ },
+ {
+  "word": "mountain.",
+  "start": 35.009,
+  "end": 35.49
+ },
+ {
+  "word": "Three",
+  "start": 35.49,
+  "end": 35.774
+ },
+ {
+  "word": "hundred",
+  "start": 35.814,
+  "end": 36.192
+ },
+ {
+  "word": "eighty-six",
+  "start": 36.232,
+  "end": 36.753
+ },
+ {
+  "word": "rounds.",
+  "start": 36.793,
+  "end": 37.171
+ },
+ {
+  "word": "Nine",
+  "start": 37.171,
+  "end": 37.47
+ },
+ {
+  "word": "thousand",
+  "start": 37.51,
+  "end": 38.047
+ },
+ {
+  "word": "pounds.",
+  "start": 38.087,
+  "end": 38.565
+ },
+ {
+  "word": "More",
+  "start": 38.565,
+  "end": 38.829
+ },
+ {
+  "word": "than",
+  "start": 38.869,
+  "end": 39.133
+ },
+ {
+  "word": "thirty-five",
+  "start": 39.173,
+  "end": 39.807
+ },
+ {
+  "word": "miles.",
+  "start": 39.847,
+  "end": 40.217
+ },
+ {
+  "word": "Luckily,",
+  "start": 40.217,
+  "end": 40.725
+ },
+ {
+  "word": "she",
+  "start": 40.765,
+  "end": 40.99
+ },
+ {
+  "word": "was",
+  "start": 41.03,
+  "end": 41.256
+ },
+ {
+  "word": "small",
+  "start": 41.296,
+  "end": 41.634
+ },
+ {
+  "word": "and",
+  "start": 41.674,
+  "end": 41.9
+ },
+ {
+  "word": "sure-footed.",
+  "start": 41.94,
+  "end": 42.673
+ },
+ {
+  "word": "Unluckily,",
+  "start": 42.673,
+  "end": 43.235
+ },
+ {
+  "word": "she",
+  "start": 43.275,
+  "end": 43.479
+ },
+ {
+  "word": "was",
+  "start": 43.519,
+  "end": 43.723
+ },
+ {
+  "word": "wounded",
+  "start": 43.763,
+  "end": 44.172
+ },
+ {
+  "word": "twice,",
+  "start": 44.212,
+  "end": 44.569
+ },
+ {
+  "word": "and",
+  "start": 44.609,
+  "end": 44.813
+ },
+ {
+  "word": "kept",
+  "start": 44.853,
+  "end": 45.109
+ },
+ {
+  "word": "going",
+  "start": 45.149,
+  "end": 45.455
+ },
+ {
+  "word": "anyway.",
+  "start": 45.495,
+  "end": 45.904
+ },
+ {
+  "word": "It",
+  "start": 45.904,
+  "end": 46.047
+ },
+ {
+  "word": "was",
+  "start": 46.087,
+  "end": 46.277
+ },
+ {
+  "word": "like",
+  "start": 46.317,
+  "end": 46.555
+ },
+ {
+  "word": "a",
+  "start": 46.595,
+  "end": 46.691
+ },
+ {
+  "word": "delivery",
+  "start": 46.731,
+  "end": 47.159
+ },
+ {
+  "word": "driver",
+  "start": 47.199,
+  "end": 47.533
+ },
+ {
+  "word": "who",
+  "start": 47.573,
+  "end": 47.763
+ },
+ {
+  "word": "memorised",
+  "start": 47.803,
+  "end": 48.28
+ },
+ {
+  "word": "every",
+  "start": 48.32,
+  "end": 48.606
+ },
+ {
+  "word": "street,",
+  "start": 48.646,
+  "end": 49.027
+ },
+ {
+  "word": "then",
+  "start": 49.067,
+  "end": 49.305
+ },
+ {
+  "word": "refused",
+  "start": 49.345,
+  "end": 49.726
+ },
+ {
+  "word": "days",
+  "start": 49.766,
+  "end": 50.004
+ },
+ {
+  "word": "off.",
+  "start": 50.044,
+  "end": 50.283
+ },
+ {
+  "word": "The",
+  "start": 50.283,
+  "end": 50.444
+ },
+ {
+  "word": "Marines",
+  "start": 50.484,
+  "end": 50.807
+ },
+ {
+  "word": "promoted",
+  "start": 50.847,
+  "end": 51.21
+ },
+ {
+  "word": "her:",
+  "start": 51.25,
+  "end": 51.452
+ },
+ {
+  "word": "corporal,",
+  "start": 51.492,
+  "end": 51.896
+ },
+ {
+  "word": "then",
+  "start": 51.936,
+  "end": 52.138
+ },
+ {
+  "word": "sergeant,",
+  "start": 52.178,
+  "end": 52.582
+ },
+ {
+  "word": "then",
+  "start": 52.622,
+  "end": 52.823
+ },
+ {
+  "word": "staff",
+  "start": 52.863,
+  "end": 53.106
+ },
+ {
+  "word": "sergeant,",
+  "start": 53.146,
+  "end": 53.549
+ },
+ {
+  "word": "chevrons",
+  "start": 53.589,
+  "end": 53.953
+ },
+ {
+  "word": "on",
+  "start": 53.993,
+  "end": 54.114
+ },
+ {
+  "word": "her",
+  "start": 54.154,
+  "end": 54.315
+ },
+ {
+  "word": "blanket.",
+  "start": 54.355,
+  "end": 54.719
+ },
+ {
+  "word": "She",
+  "start": 54.719,
+  "end": 54.907
+ },
+ {
+  "word": "retired",
+  "start": 54.947,
+  "end": 55.324
+ },
+ {
+  "word": "to",
+  "start": 55.364,
+  "end": 55.505
+ },
+ {
+  "word": "Camp",
+  "start": 55.545,
+  "end": 55.78
+ },
+ {
+  "word": "Pendleton",
+  "start": 55.82,
+  "end": 56.291
+ },
+ {
+  "word": "in",
+  "start": 56.331,
+  "end": 56.472
+ },
+ {
+  "word": "nineteen",
+  "start": 56.512,
+  "end": 56.936
+ },
+ {
+  "word": "sixty,",
+  "start": 56.976,
+  "end": 57.305
+ },
+ {
+  "word": "an",
+  "start": 57.345,
+  "end": 57.486
+ },
+ {
+  "word": "honoured",
+  "start": 57.526,
+  "end": 57.95
+ },
+ {
+  "word": "Marine",
+  "start": 57.99,
+  "end": 58.32
+ },
+ {
+  "word": "in",
+  "start": 58.36,
+  "end": 58.501
+ },
+ {
+  "word": "pastures.",
+  "start": 58.541,
+  "end": 59.012
+ },
+ {
+  "word": "Reckless",
+  "start": 59.012,
+  "end": 59.565
+ },
+ {
+  "word": "was",
+  "start": 59.605,
+  "end": 59.851
+ },
+ {
+  "word": "never",
+  "start": 59.891,
+  "end": 60.26
+ },
+ {
+  "word": "a",
+  "start": 60.3,
+  "end": 60.423
+ },
+ {
+  "word": "horse.",
+  "start": 60.463,
+  "end": 60.893
+ },
+ {
+  "word": "She",
+  "start": 60.893,
+  "end": 61.065
+ },
+ {
+  "word": "was",
+  "start": 61.105,
+  "end": 61.276
+ },
+ {
+  "word": "the",
+  "start": 61.316,
+  "end": 61.487
+ },
+ {
+  "word": "smallest",
+  "start": 61.527,
+  "end": 61.913
+ },
+ {
+  "word": "Marine",
+  "start": 61.953,
+  "end": 62.252
+ },
+ {
+  "word": "who",
+  "start": 62.292,
+  "end": 62.464
+ },
+ {
+  "word": "carried",
+  "start": 62.504,
+  "end": 62.846
+ },
+ {
+  "word": "the",
+  "start": 62.886,
+  "end": 63.057
+ },
+ {
+  "word": "heaviest",
+  "start": 63.097,
+  "end": 63.483
+ },
+ {
+  "word": "load.",
+  "start": 63.523,
+  "end": 63.78
+ }
+]

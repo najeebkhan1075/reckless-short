@@ -1,0 +1,16 @@
+{
+ "duration_s": 63.78,
+ "flash": [143, 147],
+ "fps": 30,
+ "note": "1 hook loaded climb alone, 2 Seoul racetrack purchase, 3 stable boy sister artificial leg farewell, 4 camp pack saddle training, 5 memorised trail solo route flags, 6 Outpost Vegas gun firing, 7 truck stuck she passes, 8 fifty-one trips tally stones, 9 stats shell pyramid, 10 luckily unluckily bandage keeps going, 11 delivery van analogy street, 12 promotion parade chevrons golden, 13 Camp Pendleton pasture golden, 14 never a horse proud stand golden, 15 smallest Marine callback climb golden",
+ "shots": [
+  {"id": 1, "a": 0, "b": 143}, {"id": 2, "a": 143, "b": 304},
+  {"id": 3, "a": 304, "b": 423}, {"id": 4, "a": 423, "b": 565},
+  {"id": 5, "a": 565, "b": 696}, {"id": 6, "a": 696, "b": 829},
+  {"id": 7, "a": 829, "b": 935}, {"id": 8, "a": 935, "b": 1065},
+  {"id": 9, "a": 1065, "b": 1207}, {"id": 10, "a": 1207, "b": 1377},
+  {"id": 11, "a": 1377, "b": 1508}, {"id": 12, "a": 1508, "b": 1642},
+  {"id": 13, "a": 1642, "b": 1770}, {"id": 14, "a": 1770, "b": 1827},
+  {"id": 15, "a": 1827, "b": 1913}
+ ]
+}
